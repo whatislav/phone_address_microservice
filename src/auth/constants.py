@@ -1,0 +1,2 @@
+API_KEY_HEADER_NAME = "X-API-Key"
+
