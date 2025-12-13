@@ -83,3 +83,5 @@ app.add_middleware(
     password=settings.DOCS_PASSWORD,
 )
 ```
+
+P.S. один из коммитов сделан аккаунтом, через который в GitHub залогинено IDE
